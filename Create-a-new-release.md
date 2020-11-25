@@ -12,6 +12,8 @@ Create PR for the `rel-vXXXX.X` branch.
 ### After PR is merged
 
 ```bash
+$ git checkout master
+$ git pull
 $ git tag -a vXXXX.X
 $ git push --tags
 
