@@ -3,7 +3,7 @@
 
 ```bash
 $ git checkout -b rel-vXXXX.X
-# modify logpyle/version.py
+# increment version in logpyle/version.py
 $ git commit -a && git push
 ```
 
